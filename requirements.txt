@@ -1,0 +1,13 @@
+# Algobets AI Backend - Minimal Requirements
+# ===========================================
+
+# Web Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+
+# HTTP Client
+httpx==0.25.2
+
+# Validation
+pydantic==2.5.3
+pydantic-settings==2.1.0
